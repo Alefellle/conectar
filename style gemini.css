@@ -1,0 +1,63 @@
+.section{
+    display: flex;
+    flex-flow: row wrap;
+}
+.parte-izquierda{
+    background-color: aqua;
+    width: 26%;
+    padding: 1%;
+    height: 1000px;
+}
+.parte-derecha {
+    background-color: rgb(255, 40, 40); /* Rojo */
+    margin: 0;
+    width: 70%; 
+    padding: 1%; 
+    height: 100vh; /* Ajustado para mejor visualización */
+    display: flex; /* Añadir display: flex al padre principal */
+    flex-direction: column; /* Para que 'arriba' y 'abajo' se apilen verticalmente */
+}
+
+/* Contenedor Superior (Platos 1 y 2) */
+.parte-derecha-arriba {
+    display: flex; /* Esto hace que los platos se muestren en línea horizontal */
+    width: 100%;
+    /* Puedes establecer una altura fija o usar flex-grow */
+    flex-grow: 1; 
+}
+
+/* Contenedor Inferior (Platos 3 y 4) */
+.parte-derecha-abajo {
+    display: flex; /* Esto hace que los platos se muestren en línea horizontal */
+    width: 100%;
+    /* Puedes establecer una altura fija o usar flex-grow */
+    flex-grow: 1;
+}
+
+/* Estilos genéricos para todos los platos */
+.plato {
+    background-color: green; /* Color de ejemplo */
+    margin: 0;
+    padding: 1%;
+    /* Flex-basis: 0; y flex-grow: 1; hace que todos los platos compartan el espacio por igual */
+    flex-basis: 0; 
+    flex-grow: 1;
+    height: 100%; /* Para que los platos llenen la altura de su contenedor */
+}
+
+/* Estilos específicos de cada plato para distinguirlos visualmente */
+.plato1 {
+    background-color: yellow; /* Plato 1 */
+}
+
+.plato2 {
+    background-color: darkgreen; /* Plato 2 (cambiado de tu imagen para diferenciar) */
+}
+
+.plato3 {
+    background-color: violet; /* Plato 3 */
+}
+
+.plato4 {
+    background-color: salmon; /* Plato 4 */
+}
